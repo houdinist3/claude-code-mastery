@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="VFX 아티스트 / TD 웹 이력서 포트폴리오">
+
+    <!-- OG 메타태그 -->
+    <meta property="og:title" content="홍길동 | VFX Artist / TD">
+    <meta property="og:description" content="영화와 드라마의 시각효과 제작에 참여하고 있는 VFX 아티스트입니다.">
+    <meta property="og:type" content="website">
+
+    <title>홍길동 | VFX Artist / TD</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        vfx: {
+                            black: '#0a0a0f',
+                            dark: '#0d1117',
+                            navy: '#161b22',
+                            card: '#1c2333',
+                            border: '#30363d',
+                            yellow: '#ffe81f',
+                            blue: '#58a6ff',
+                            cyan: '#39d2e6',
+                            green: '#3fb950',
+                            red: '#f85149',
+                            purple: '#bc8cff',
+                            text: '#e6edf3',
+                            dim: '#8b949e',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body class="bg-vfx-black text-vfx-text font-sans">
+
+    <!-- ── 네비게이션 ── -->
+    <nav id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300 bg-transparent">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex items-center justify-between h-16">
+            <!-- 로고 -->
+            <a href="#hero" class="text-vfx-yellow font-bold text-lg tracking-wider">GD.HONG</a>
+
+            <!-- 데스크탑 메뉴 -->
+            <ul class="hidden md:flex space-x-8 text-sm tracking-wide">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#filmography" class="nav-link">Filmography</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+
+            <!-- 모바일 햄버거 -->
+            <button id="menu-toggle" class="md:hidden text-vfx-text p-2">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- 모바일 드롭다운 -->
+        <div id="mobile-menu" class="hidden md:hidden bg-vfx-dark/95 backdrop-blur-sm">
+            <ul class="flex flex-col items-center space-y-4 py-6 text-sm tracking-wide">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#filmography" class="nav-link">Filmography</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ── 히어로 섹션 ── -->
+    <section id="hero" class="relative min-h-screen flex flex-col items-center justify-center text-center px-4">
+        <div class="hero-bg absolute inset-0 z-0"></div>
+
+        <div class="relative z-10">
+            <h1 class="text-5xl sm:text-6xl md:text-7xl font-bold tracking-tight mb-4">
+                <span class="text-vfx-yellow">홍</span>길동
+            </h1>
+            <p class="text-xl sm:text-2xl text-vfx-cyan font-light tracking-widest mb-6">
+                VFX Artist / TD
+            </p>
+            <p class="text-vfx-dim text-base sm:text-lg max-w-xl mx-auto italic">
+                "디지털로 불가능을 가능하게 만듭니다"
+            </p>
+        </div>
+
+        <!-- 스크롤 다운 -->
+        <a href="#about" class="absolute bottom-10 z-10 scroll-arrow">
+            <svg class="w-8 h-8 text-vfx-dim" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/>
+            </svg>
+        </a>
+    </section>
+
+    <!-- ── About 섹션 ── -->
+    <section id="about" class="py-20 sm:py-28 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="section-title text-3xl font-bold text-vfx-yellow mb-12 text-center">
+                ABOUT
+            </h2>
+
+            <!-- 자기소개 -->
+            <div class="reveal-up text-center mb-16">
+                <p class="text-vfx-text text-lg leading-relaxed max-w-2xl mx-auto">
+                    영화와 드라마의 시각효과 제작에 8년째 참여하고 있는 VFX 아티스트입니다.
+                    Houdini 기반 FX 시뮬레이션과 Nuke 합성을 전문으로 하며,
+                    Python과 C++를 활용한 파이프라인 툴 개발까지 영역을 넓혀가고 있습니다.
+                </p>
+            </div>
+
+            <!-- 경력 숫자 -->
+            <div class="grid grid-cols-3 gap-6 sm:gap-8 text-center">
+                <div class="reveal-up">
+                    <span class="stat-number text-4xl sm:text-5xl font-bold text-vfx-cyan" data-target="8">0</span>
+                    <span class="text-vfx-yellow text-2xl">+</span>
+                    <p class="text-vfx-dim mt-2 text-sm sm:text-base">Years Experience</p>
+                </div>
+                <div class="reveal-up">
+                    <span class="stat-number text-4xl sm:text-5xl font-bold text-vfx-cyan" data-target="15">0</span>
+                    <span class="text-vfx-yellow text-2xl">+</span>
+                    <p class="text-vfx-dim mt-2 text-sm sm:text-base">Projects</p>
+                </div>
+                <div class="reveal-up">
+                    <span class="stat-number text-4xl sm:text-5xl font-bold text-vfx-cyan" data-target="5">0</span>
+                    <p class="text-vfx-dim mt-2 text-sm sm:text-base">Tools</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Skills 섹션 ── -->
+    <section id="skills" class="py-20 sm:py-28 px-4 bg-vfx-dark">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="section-title text-3xl font-bold text-vfx-yellow mb-12 text-center">
+                SKILLS
+            </h2>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Houdini -->
+                <div class="reveal-up skill-card bg-vfx-card border border-vfx-border rounded-lg p-6 hover:border-vfx-cyan hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="text-xl font-semibold text-vfx-text">Houdini</h3>
+                        <span class="text-vfx-cyan text-sm font-mono">90%</span>
+                    </div>
+                    <p class="text-vfx-dim text-sm mb-1">FX / Simulation</p>
+                    <p class="text-vfx-dim text-xs mb-4">파티클, 유체, 파괴 시뮬레이션</p>
+                    <div class="w-full h-2 bg-vfx-navy rounded-full overflow-hidden">
+                        <div class="progress-bar h-full bg-gradient-to-r from-vfx-cyan to-vfx-blue rounded-full" data-width="90" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <!-- Maya -->
+                <div class="reveal-up skill-card bg-vfx-card border border-vfx-border rounded-lg p-6 hover:border-vfx-cyan hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="text-xl font-semibold text-vfx-text">Maya</h3>
+                        <span class="text-vfx-cyan text-sm font-mono">85%</span>
+                    </div>
+                    <p class="text-vfx-dim text-sm mb-1">3D Modeling / Animation</p>
+                    <p class="text-vfx-dim text-xs mb-4">모델링, 애니메이션, 리깅</p>
+                    <div class="w-full h-2 bg-vfx-navy rounded-full overflow-hidden">
+                        <div class="progress-bar h-full bg-gradient-to-r from-vfx-cyan to-vfx-blue rounded-full" data-width="85" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <!-- Nuke -->
+                <div class="reveal-up skill-card bg-vfx-card border border-vfx-border rounded-lg p-6 hover:border-vfx-cyan hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="text-xl font-semibold text-vfx-text">Nuke</h3>
+                        <span class="text-vfx-cyan text-sm font-mono">90%</span>
+                    </div>
+                    <p class="text-vfx-dim text-sm mb-1">Compositing</p>
+                    <p class="text-vfx-dim text-xs mb-4">합성, 컬러 그레이딩</p>
+                    <div class="w-full h-2 bg-vfx-navy rounded-full overflow-hidden">
+                        <div class="progress-bar h-full bg-gradient-to-r from-vfx-cyan to-vfx-blue rounded-full" data-width="90" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <!-- Python -->
+                <div class="reveal-up skill-card bg-vfx-card border border-vfx-border rounded-lg p-6 hover:border-vfx-cyan hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="text-xl font-semibold text-vfx-text">Python</h3>
+                        <span class="text-vfx-cyan text-sm font-mono">75%</span>
+                    </div>
+                    <p class="text-vfx-dim text-sm mb-1">Pipeline TD</p>
+                    <p class="text-vfx-dim text-xs mb-4">파이프라인 툴 개발, 자동화</p>
+                    <div class="w-full h-2 bg-vfx-navy rounded-full overflow-hidden">
+                        <div class="progress-bar h-full bg-gradient-to-r from-vfx-cyan to-vfx-blue rounded-full" data-width="75" style="width: 0%;"></div>
+                    </div>
+                </div>
+
+                <!-- C++ -->
+                <div class="reveal-up skill-card bg-vfx-card border border-vfx-border rounded-lg p-6 hover:border-vfx-cyan hover:-translate-y-1">
+                    <div class="flex items-center justify-between mb-2">
+                        <h3 class="text-xl font-semibold text-vfx-text">C++</h3>
+                        <span class="text-vfx-cyan text-sm font-mono">60%</span>
+                    </div>
+                    <p class="text-vfx-dim text-sm mb-1">Plugin Development</p>
+                    <p class="text-vfx-dim text-xs mb-4">Houdini HDK 커스텀 플러그인</p>
+                    <div class="w-full h-2 bg-vfx-navy rounded-full overflow-hidden">
+                        <div class="progress-bar h-full bg-gradient-to-r from-vfx-cyan to-vfx-blue rounded-full" data-width="60" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Filmography 섹션 ── -->
+    <section id="filmography" class="py-20 sm:py-28 px-4">
+        <div class="max-w-5xl mx-auto">
+            <h2 class="section-title text-3xl font-bold text-vfx-yellow mb-8 text-center">
+                FILMOGRAPHY
+            </h2>
+
+            <!-- 필터 버튼 -->
+            <div class="flex justify-center gap-3 mb-12">
+                <button class="filter-btn active px-5 py-2 rounded-full text-sm font-medium border border-vfx-border transition-all duration-200" data-filter="all">전체</button>
+                <button class="filter-btn px-5 py-2 rounded-full text-sm font-medium border border-vfx-border transition-all duration-200" data-filter="영화">영화</button>
+                <button class="filter-btn px-5 py-2 rounded-full text-sm font-medium border border-vfx-border transition-all duration-200" data-filter="드라마">드라마</button>
+            </div>
+
+            <!-- 작품 카드 그리드 (JS 렌더링) -->
+            <div id="filmography-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            </div>
+        </div>
+    </section>
+
+    <!-- ── Contact 섹션 ── -->
+    <section id="contact" class="py-20 sm:py-28 px-4 bg-vfx-dark">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="section-title text-3xl font-bold text-vfx-yellow mb-12">
+                CONTACT
+            </h2>
+
+            <div class="reveal-up space-y-8">
+                <!-- 이메일 -->
+                <a href="mailto:vfx.hong@example.com" class="inline-flex items-center gap-3 text-vfx-text hover:text-vfx-cyan transition-colors text-lg">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                    </svg>
+                    vfx.hong@example.com
+                </a>
+
+                <!-- 소셜 링크 -->
+                <div class="flex justify-center gap-6">
+                    <!-- LinkedIn -->
+                    <a href="#" target="_blank" class="social-link" aria-label="LinkedIn">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
+                        </svg>
+                    </a>
+                    <!-- Vimeo -->
+                    <a href="#" target="_blank" class="social-link" aria-label="Vimeo">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M23.977 6.416c-.105 2.338-1.739 5.543-4.894 9.609-3.268 4.247-6.026 6.37-8.29 6.37-1.409 0-2.578-1.294-3.553-3.881L5.322 11.4C4.603 8.816 3.834 7.522 3.01 7.522c-.179 0-.806.378-1.881 1.132L0 7.197a315.065 315.065 0 003.501-3.128C5.08 2.701 6.266 1.984 7.055 1.91c1.867-.18 3.016 1.1 3.447 3.838.465 2.953.789 4.789.971 5.507.539 2.45 1.131 3.674 1.776 3.674.502 0 1.256-.796 2.265-2.385 1.004-1.589 1.54-2.797 1.612-3.628.144-1.371-.395-2.061-1.614-2.061-.574 0-1.167.121-1.777.391 1.186-3.868 3.434-5.757 6.762-5.637 2.473.06 3.628 1.664 3.493 4.797l-.013.01z"/>
+                        </svg>
+                    </a>
+                    <!-- ArtStation -->
+                    <a href="#" target="_blank" class="social-link" aria-label="ArtStation">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M0 17.723l2.027 3.505h.001a2.424 2.424 0 002.164 1.333h13.457l-2.792-4.838H0zm24-2.218a2.42 2.42 0 00-.468-1.432L14.837 0H9.554a2.42 2.42 0 00-2.1 1.215L.453 13.505h7.537l4.188-7.585 5.053 9.585H24zm-7.264 2.218L12.97 24h4.684a2.424 2.424 0 002.1-1.215l2.246-3.89v-.172h-5.264z"/>
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- PDF 다운로드 -->
+                <div class="mt-4">
+                    <a href="#" class="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-vfx-yellow text-vfx-black font-semibold hover:bg-vfx-cyan transition-all duration-300 hover:scale-105">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 10v6m0 0l-3-3m3 3l3-3m2 8H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/>
+                        </svg>
+                        Resume PDF
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── 푸터 ── -->
+    <footer class="py-8 text-center text-vfx-dim text-sm border-t border-vfx-border">
+        <p>&copy; 2024 홍길동. All rights reserved.</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
